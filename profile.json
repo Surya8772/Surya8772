@@ -1,0 +1,62 @@
+{
+  "username": "Surya8772",
+  "name": "Surya Prakash Rana",
+  "accent": "#d7ff3c",
+  "roles": ["Full-Stack Dev", "Python & AI/ML", "Android Dev"],
+  "chips": ["@Surya8772", "MCA · open to collaborate"],
+  "headlines": [
+    "I build full-stack, AI/ML & Android apps.",
+    "Shipped KrishiRakshak, HealthHeaven & ARTH.",
+    "Turning ideas into real-world software."
+  ],
+  "about": "I'm an MCA graduate and software developer working across Full-Stack Web (React, Node, Express, MongoDB), Python (Django, Flask, FastAPI), AI/ML & NLP, and Android apps with Flutter & Dart. I enjoy turning real-world problems into clean, scalable applications.",
+  "now": "building AI/ML apps and deepening full-stack & open-source skills.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "surya-prakash-rana",
+      "url": "https://www.linkedin.com/in/surya-prakash-rana-498446349/"
+    },
+    {
+      "kind": "website",
+      "label": "Portfolio",
+      "handle": "Vercel · Live Site",
+      "url": "https://portfolio-surya-prakash-rana.vercel.app/"
+    },
+    {
+      "kind": "instagram",
+      "label": "Instagram",
+      "handle": "@_.its._.rana._",
+      "url": "https://instagram.com/_.its._.rana._/"
+    }
+  ],
+  "work_subtitle": "selected projects",
+  "projects": [
+    {
+      "repo": "Plant_Disease_Detection",
+      "description": "AI potato & tomato leaf disease detector built with MobileNetV2 CNN in 5 languages.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    },
+    {
+      "repo": "Hospital_Management_System",
+      "description": "HealthHeaven: MERN hospital, blood bank, ambulance & admin dashboard platform.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "Job-Market-Analyzer",
+      "description": "AI/ML & NLP platform for job trends, salary prediction, and skill-gap analysis.",
+      "language": "Python / HTML",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "Pose_Detection_App",
+      "description": "Flutter Android app for real-time body-pose detection and interactive fitness.",
+      "language": "Dart",
+      "language_color": "#00B4AB"
+    }
+  ],
+  "tools": ["py", "ts", "js", "react", "nodejs", "django", "flask", "fastapi", "flutter", "dart", "mongodb", "mysql"]
+}
