@@ -2,15 +2,25 @@
   "username": "Surya8772",
   "name": "Surya Prakash Rana",
   "accent": "#d7ff3c",
+  "auto_hero": true,
+  "auto_about": true,
+  "auto_projects": true,
+  "auto_tools": true,
   "roles": ["Full-Stack Dev", "Python & AI/ML", "Android Dev"],
   "chips": ["@Surya8772", "MCA · open to collaborate"],
   "headlines": [
-    "I build full-stack, AI/ML & Android apps.",
-    "Shipped KrishiRakshak, HealthHeaven & ARTH.",
-    "Turning ideas into real-world software."
+    "I build full-stack, AI/ML & Android apps."
   ],
-  "about": "I'm an MCA graduate and software developer working across Full-Stack Web (React, Node, Express, MongoDB), Python (Django, Flask, FastAPI), AI/ML & NLP, and Android apps with Flutter & Dart. I enjoy turning real-world problems into clean, scalable applications.",
-  "now": "building AI/ML apps and deepening full-stack & open-source skills.",
+  "about": "I'm an MCA graduate and software developer working across Full-Stack Web (React, Next.js, Node, Express, MongoDB), Python (Django, Flask, FastAPI), AI/ML & NLP, and Android apps with Flutter & Dart. I enjoy turning real-world problems into clean, scalable applications.",
+  "now_suffix": "and deepening full-stack & AI/ML skills.",
+  "repo_display_names": {
+    "Plant_Disease_Detection": "KrishiRakshak",
+    "Hospital_Management_System": "HealthHeaven",
+    "Project-Management-Platform-ARTH": "ARTH",
+    "Rana-s-Kitchen": "RANA's Kitchen",
+    "Job-Market-Analyzer": "Job Market Analyzer",
+    "Pose_Detection_App": "Pose Detection App"
+  },
   "links": [
     {
       "kind": "linkedin",
@@ -31,32 +41,15 @@
       "url": "https://instagram.com/_.its._.rana._/"
     }
   ],
-  "work_subtitle": "selected projects",
-  "projects": [
-    {
-      "repo": "Plant_Disease_Detection",
-      "description": "AI potato & tomato leaf disease detector built with MobileNetV2 CNN in 5 languages.",
-      "language": "TypeScript",
-      "language_color": "#3178c6"
-    },
-    {
-      "repo": "Hospital_Management_System",
-      "description": "HealthHeaven: MERN hospital, blood bank, ambulance & admin dashboard platform.",
-      "language": "JavaScript",
-      "language_color": "#f1e05a"
-    },
-    {
-      "repo": "Job-Market-Analyzer",
-      "description": "AI/ML & NLP platform for job trends, salary prediction, and skill-gap analysis.",
-      "language": "Python / HTML",
-      "language_color": "#3572A5"
-    },
-    {
-      "repo": "Pose_Detection_App",
-      "description": "Flutter Android app for real-time body-pose detection and interactive fitness.",
-      "language": "Dart",
-      "language_color": "#00B4AB"
-    }
-  ],
-  "tools": ["py", "ts", "js", "react", "nodejs", "django", "flask", "fastapi", "flutter", "dart", "mongodb", "mysql"]
+  "project_descriptions": {
+    "Plant_Disease_Detection": "AI potato & tomato leaf disease detector built with MobileNetV2 CNN in 5 languages.",
+    "Hospital_Management_System": "HealthHeaven: MERN hospital, blood bank, ambulance & admin dashboard platform.",
+    "Job-Market-Analyzer": "AI/ML & NLP platform for job trends, salary prediction, and skill-gap analysis.",
+    "Pose_Detection_App": "Flutter Android app for real-time body-pose detection and interactive fitness.",
+    "Rana-s-Kitchen": "QR dine-in ordering, kitchen display, billing, Razorpay & owner admin system.",
+    "Project-Management-Platform-ARTH": "Jira/Trello-style PBAC project platform with Django, MySQL, React & Three.js.",
+    "Portfolio": "Netflix-inspired 3D portfolio built with Next.js 16, Three.js & Supabase."
+  },
+  "base_tools": ["git", "github", "java", "angular"],
+  "extra_tools": ["cloudflare"]
 }

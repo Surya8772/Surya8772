@@ -5,7 +5,7 @@ on:
     - cron: "30 0 * * *" # every day at 00:30 UTC
   workflow_dispatch:
   push:
-    paths: [".github/workflows/profile.yml", "scripts/**"]
+    paths: [".github/workflows/profile.yml", "scripts/**", "profile.json"]
 
 jobs:
   build:
@@ -14,6 +14,11 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v6
+
+      - name: Auto-update hero, about, featured repos, tools & README
+        run: python3 scripts/update_profile.py ${{ github.repository_owner }} .
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: 3D city with stats
         run: python3 scripts/city.py ${{ github.repository_owner }} profile/city-3d.svg --accent "#d7ff3c"
@@ -29,6 +34,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
-          git commit -m "Update profile city and fish" || exit 0
+          git add -A README.md assets profile/*.svg
+          git diff --staged --quiet && exit 0
+          git commit -m "Auto-update profile panels, city and fish"
           git push

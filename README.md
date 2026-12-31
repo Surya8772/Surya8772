@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="I build full-stack, AI/ML &amp; Android apps. Shipped KrishiRakshak, HealthHeaven &amp; ARTH. Turning ideas into real-world software. I&#x27;m an MCA graduate and software developer working across Full-Stack Web (React, Node, Express, MongoDB), Python (Django, Flask, FastAPI), AI/ML &amp; NLP, and Android apps with Flutter &amp; Dart. I enjoy turning real-world problems into clean, scalable applications. Right now: building AI/ML apps and deepening full-stack &amp; open-source skills.">
+  <img src="assets/about.svg" width="100%" alt="I build full-stack, AI/ML &amp; Android apps. Shipped HealthHeaven, Job Market Analyzer &amp; Pose Detection App. 10 public repos across TypeScript, Python, JavaScript. I&#x27;m an MCA graduate and software developer working across Full-Stack Web (React, Next.js, Node, Express, MongoDB), Python (Django, Flask, FastAPI), AI/ML &amp; NLP, and Android apps with Flutter &amp; Dart. I enjoy turning real-world problems into clean, scalable applications. Right now: building KrishiRakshak (TypeScript) and deepening full-stack &amp; AI/ML skills.">
 </p>
 
 <p align="center">
@@ -17,14 +17,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Surya8772/Plant_Disease_Detection"><img src="assets/project-1.svg" width="49%" alt="Plant_Disease_Detection: AI potato &amp; tomato leaf disease detector built with MobileNetV2 CNN in 5 languages."></a>
-  <a href="https://github.com/Surya8772/Hospital_Management_System"><img src="assets/project-2.svg" width="49%" alt="Hospital_Management_System: HealthHeaven: MERN hospital, blood bank, ambulance &amp; admin dashboard platform."></a>
-  <a href="https://github.com/Surya8772/Job-Market-Analyzer"><img src="assets/project-3.svg" width="49%" alt="Job-Market-Analyzer: AI/ML &amp; NLP platform for job trends, salary prediction, and skill-gap analysis."></a>
-  <a href="https://github.com/Surya8772/Pose_Detection_App"><img src="assets/project-4.svg" width="49%" alt="Pose_Detection_App: Flutter Android app for real-time body-pose detection and interactive fitness."></a>
+  <a href="https://github.com/Surya8772/Hospital_Management_System"><img src="assets/project-1.svg" width="49%" alt="Hospital_Management_System: HealthHeaven: MERN hospital, blood bank, ambulance &amp; admin dashboard platform."></a>
+  <a href="https://github.com/Surya8772/Job-Market-Analyzer"><img src="assets/project-2.svg" width="49%" alt="Job-Market-Analyzer: AI/ML &amp; NLP platform for job trends, salary prediction, and skill-gap analysis."></a>
+  <a href="https://github.com/Surya8772/Pose_Detection_App"><img src="assets/project-3.svg" width="49%" alt="Pose_Detection_App: Flutter Android app for real-time body-pose detection and interactive fitness."></a>
+  <a href="https://github.com/Surya8772/Portfolio"><img src="assets/project-4.svg" width="49%" alt="Portfolio: Netflix-inspired 3D portfolio built with Next.js 16, Three.js &amp; Supabase."></a>
 </p>
 
 <p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Tools I use: py, ts, js, react, nodejs, django, flask, fastapi, flutter, dart, mongodb, mysql">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: py, ts, js, dart, html, css, cpp, c, java, bash, react, nextjs, angular, tailwind, vite, threejs, flutter, nodejs, express, django, flask, fastapi, mongodb, mysql, postgres, redis, supabase, firebase, cloudflare, tensorflow, opencv, sklearn, docker, vercel, vitest, sentry, git, github, githubactions">
 </p>
 
 <p align="center">
