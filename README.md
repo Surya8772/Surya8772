@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="I build full-stack, AI/ML &amp; Android apps. Shipped HealthHeaven, Job Market Analyzer &amp; Pose Detection App. 10 public repos across TypeScript, Python, JavaScript. I&#x27;m an MCA graduate and software developer working across Full-Stack Web (React, Next.js, Node, Express, MongoDB), Python (Django, Flask, FastAPI), AI/ML &amp; NLP, and Android apps with Flutter &amp; Dart. I enjoy turning real-world problems into clean, scalable applications. Right now: building KrishiRakshak (TypeScript) and deepening full-stack &amp; AI/ML skills.">
+  <img src="assets/about.svg" width="100%" alt="I build full-stack, AI/ML &amp; Android apps. Shipped HealthHeaven, Job Market Analyzer &amp; Pose Detection App. 10 public repos across TypeScript, Python, JavaScript. I&#x27;m an MCA graduate and software developer working across Full-Stack Web (React, Next.js, Node, Express, MongoDB), Python (Django, Flask, FastAPI), AI/ML &amp; NLP, and Android apps with Flutter &amp; Dart. I enjoy turning real-world problems into clean, scalable applications. Right now: building RANA&#x27;s Kitchen (Python) and deepening full-stack &amp; AI/ML skills.">
 </p>
 
 <p align="center">
